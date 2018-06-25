@@ -1,4 +1,4 @@
-Thanks for your interest in facebook-for-woocommerce!
+Howdy! The Facebook for WooCommerce Wiki is where we place our developer focused documentation for common questions.
 
 If your issue is a feature request or feedback for the developers, reply with `Feature Request` or `Feedback`.
 If you are a developer or have a question for the developers related to code, reply with `Developer Question`.
