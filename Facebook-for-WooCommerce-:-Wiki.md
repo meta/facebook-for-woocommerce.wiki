@@ -1,8 +1,4 @@
-Howdy! The Facebook for WooCommerce Wiki is where we place our developer focused documentation for common questions.
-
-If your issue is a feature request or feedback for the developers, reply with `Feature Request` or `Feedback`.
-If you are a developer or have a question for the developers related to code, reply with `Developer Question`.
-Your comment will be categorized accordingly, and we will read it and reply when we can.
+Howdy! The Facebook for WooCommerce Wiki is where we place our documentation for common questions.
 
 If you have encountered a bug or a problem with the plugin, the steps below contain information to help you resolve the issue yourself and provide us information we need to help you with your problem.
 
@@ -23,7 +19,7 @@ If you do find a similar issue, leave a comment on that issue and close this one
 
 ## Necessary Information
 
-**If the above steps did not help, please provide the following information in your next comment in order for us to debug your problem:**
+**If the above steps did not help, please provide the following information in a new issue in order for us to debug your problem:**
 
 * WooCommerce version
 * WordPress version
@@ -35,6 +31,3 @@ If you do find a similar issue, leave a comment on that issue and close this one
 * (If applicable) Detailed steps you took in order to see the problem
 
 Please include `Debug Ready` in your reply so our automated system can flag your issue for manual review. Please note that due to a high volume of issues, we may not be able to respond immediately.
-
-Thanks for your patience,
-The Facebook Dev Team (@mengyingdu, @dmitridr, @sammul, @jieminz22)
