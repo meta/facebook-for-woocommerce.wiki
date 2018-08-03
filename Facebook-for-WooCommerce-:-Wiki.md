@@ -1,12 +1,16 @@
-Howdy! The Facebook for WooCommerce Wiki is where we place our documentation for common questions.
+Our developer team tries to provide personal support on GitHub whenever possible.
 
-If you have encountered a bug or a problem with the plugin, the steps below contain information to help you resolve the issue yourself and provide us information we need to help you with your problem.
+If you have a feature request or feedback for the developers, reply with **Feature Request** or **Feedback**.
+
+If you're a developer or have a question for the developers related to code, reply with Developer Question.
+
+If you're running ads with us, reply with **Advertiser**.
+
+If you've encountered a bug or a problem with the plugin, keep reading for information that can help you resolve the issue yourself or provide us details we need to help you."
 
 ## Search Existing Issues
 
-**First, please [search our issues](https://github.com/facebookincubator/facebook-for-woocommerce/issues?q=) to see if your problem has been reported before.**
-There may already be a workaround or a solution to your problem. You can search our issues using [the search bar near the top of our issues page](https://github.com/facebookincubator/facebook-for-woocommerce/issues?q=); be sure to search both _open_ and _closed_ issues.
-If you do find a similar issue, leave a comment on that issue and close this one. Your comment helps us prioritize which existing issues are important and urgent.
+First, please [search our issues](https://github.com/facebookincubator/facebook-for-woocommerce/issues?q=) to see if your problem has been reported before. There may already be a workaround or a solution to your problem. You can search our issues using [the search bar near the top of our issues page](https://github.com/facebookincubator/facebook-for-woocommerce/issues?q=). Be sure to search both *open* and *closed* issues. If you do find a similar issue, leave a comment on that issue instead of creating a new one. Your comment helps us prioritize which existing issues are important and urgent.
 
 ## Common Resolution Methods
 
