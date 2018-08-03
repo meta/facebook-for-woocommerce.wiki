@@ -47,4 +47,5 @@ If you haven't responded to our automated message or if you haven't made a pull 
 Please note that we're not always able to provide support for issues related to other plugins' interaction with this plugin or related to the Facebook advertising interface. To get support related to Facebook ads, try visiting the [Facebook Ads Help Center](https://www.facebook.com/business/help).
 
 Thank you,
+
 The Facebook Dev Team
