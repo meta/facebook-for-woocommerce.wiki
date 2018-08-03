@@ -2,7 +2,7 @@ Our developer team tries to provide personal support on GitHub whenever possible
 
 If you have a feature request or feedback for the developers, reply with **Feature Request** or **Feedback**.
 
-If you're a developer or have a question for the developers related to code, reply with Developer Question.
+If you're a developer or have a question for the developers related to code, reply with **Developer Question**.
 
 If you're running ads with us, reply with **Advertiser**.
 
@@ -14,9 +14,9 @@ First, please [search our issues](https://github.com/facebookincubator/facebook-
 
 ## Common Resolution Methods
 
-**If you are experiencing a problem or bug and have not found any similar issue, please try the following:**
+If you're experiencing a problem or bug and have not found any similar issue, please try the following:
 
-* Upgrade to the latest version of the plugin.
+* Upgrade to the latest version of the plugin
 * Try to `Resync` products using the button on the plugin config page
 * Reset the plugin by selecting `Reconfigure > Advanced Options > Delete`, and setting up this plugin again.
 * Try to deactivate other plugins that you think may be interfering, then reset and set up again.
