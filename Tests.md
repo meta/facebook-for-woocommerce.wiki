@@ -18,7 +18,7 @@ The first time you want to run the test suites you should create a local configu
 
 1. Now edit the `.env` file and update all environment variables to match your local environment
 
-    You'd want to run the tests on a website that you only use for running tests and make sure that the plugin repository is either installed directly or symlinked to the `wp-content/plugins` of the test website. Codeception automatically copies (and then removes) the necessary files from the plugin repo to the plugins directory on the test site (see the `Copier` extension configuration on `codeception.yml`)
+    You'd want to run the tests on a website that you only use for running tests and make sure that the plugin repository is NOT installed directly or symlinked to the `wp-content/plugins` of the test website. Codeception automatically copies (and then removes) the necessary files from the plugin repo to the plugins directory on the test site (see the `Copier` extension configuration on `codeception.yml`)
 
 1. Prepare a database dump for the test website
 
