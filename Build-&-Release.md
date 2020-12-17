@@ -10,9 +10,8 @@
 
 ## Deploy
 
+1. Set the `WP_SVN_USER` environment variable to the username that should be used to push changes to WordPress.org. Saké will ask for the password the first time that user attempts to commit.
 1. Use `npx sake deploy --deployAssets=0` to skip the `shell:svn_commit_assets` action not used on this repo
-
-**TODO:** update command to pass SVN user
 
 ## After deploy
 
