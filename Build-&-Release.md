@@ -10,6 +10,33 @@
 
 ## Deploy
 
+Facebook for WooCommerce uses Sake to build assets and deploy new versions. You can check the [Getting started](https://github.com/skyverge/sake/wiki/Getting-started) page for installation instructions.
+
+### Environment configuration
+
+Once Sake is installed, you'll have to set a value for the following environment variables. Make sure to copy `.env.dist` to `.env` and provide a value.
+
+- `GITHUB_USERNAME`: your GitHub username
+-  `GITHUB_API_KEY`: used to access the GitHub API to retrieve information about the repository and to create releases automatically. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=Facebook+for+WooCommerce+Deployments).
+- `WP_SVN_USER`: the username of a WordPress.org user with permissions to commit changes to https://plugins.svn.wordpress.org/facebook-for-woocommerce/. Sake will ask for the password the first time that the user attempts to commit.
+- `SAKE_PRE_RELEASE_PATH`: a path to a directory where the zip files generated with `sake prerelease` should be stored (e.g. `~/Projects/prereleases`)
+
+You can also define these variables as shell environment variables in your `.bash_profile` (or `.zprofile` if you use zsh).
+
+### Deploy via Sake
+
+Run `composer install --no-dev` as a sanity check to confirm that your vendor directory is clean. It doesn't hurt if you want remove the `vendor` directory entirely and let Sake create it again during the deploy process.
+
+Then, deploy the new version with:
+
+```
+npx sake deploy --deployAssets=0
+```
+
+Check the [Configuration](https://github.com/skyverge/sake/wiki/Configuration) and [CLI Options](https://github.com/skyverge/sake/wiki/CLI-options) pages to learn more about how to control Sake.
+
+## Deploy (Pre February 2021 for Reference)
+
 1. Set the `WP_SVN_USER` environment variable to the username that should be used to push changes to WordPress.org. Saké will ask for the password the first time that user attempts to commit.
 1. Use `npx sake deploy --deployAssets=0` to skip the `shell:svn_commit_assets` action not used on this repo
 
