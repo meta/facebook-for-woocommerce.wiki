@@ -2,7 +2,7 @@
 ## Before deploy
 
 1. Ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version
-1. Ensure the changelog date and version uses the following format: `{year}.nn.nn {version}-dev.{number}`. Sake expects to see and will replace `2020.nn.nn` with the current version and `{version}-dev.{number}` with the version selected during deploy.
+1. Ensure the changelog date and version uses the following format: `{year}.nn.nn {version}-dev.{number}`. Sake expects to see and will replace `2021.nn.nn` with the current version and `{version}-dev.{number}` with the version selected during deploy.
 1. Ensure that the value for the `Stable tag` header in `readme.txt` is `{version}-dev.{number}`
 1. Ensure that the value for the `WC_Facebookcommerce::VERSION` constant is `{version}-dev.{number}`
 1. Ensure that the value for the `Version` header in `facebook-for-woocommerce.php` is `{version}-dev.{number}`
