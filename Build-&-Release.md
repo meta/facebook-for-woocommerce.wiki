@@ -1,3 +1,4 @@
+This document is out of date - please refer to [P2 docs](https://venturesp2.wordpress.com/how-we-work/release-process-facebook-for-woocommerce/)
 
 ## Before deploy
 
