@@ -15,7 +15,7 @@ Facebook for WooCommerce uses Sake to build assets and deploy new versions. You 
 
 ### Environment configuration
 
-Once Sake is installed, you'll have to set a value for the following environment variables. Make sure to copy `.env.dist` to `.env` and provide a value.
+Once Sake is installed, you'll have to set a value for the following environment variables. Make sure to copy `.dist.env` to `.env` and provide a value.
 
 - `GITHUB_USERNAME`: your GitHub username
 -  `GITHUB_API_KEY`: used to access the GitHub API to retrieve information about the repository and to create releases automatically. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=Facebook+for+WooCommerce+Deployments).
