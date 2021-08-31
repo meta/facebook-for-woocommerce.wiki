@@ -8,6 +8,7 @@ This document is out of date - please refer to [P2 docs](https://venturesp2.word
 1. Ensure that the value for the `WC_Facebookcommerce::VERSION` constant is `{version}-dev.{number}`
 1. Ensure that the value for the `Version` header in `facebook-for-woocommerce.php` is `{version}-dev.{number}`
 1. Ensure you have no untracked files or uncommitted changes on your working directory
+1. Ensure you have `svn` installed on your system by running `which svn`. For macOS, `svn` can be installed (if missing) using `brew install svn`.
 
 ## Deploy
 
@@ -18,7 +19,7 @@ Facebook for WooCommerce uses Sake to build assets and deploy new versions. You 
 Once Sake is installed, you'll have to set a value for the following environment variables. Make sure to copy `.dist.env` to `.env` and provide a value.
 
 - `GITHUB_USERNAME`: your GitHub username
--  `GITHUB_API_KEY`: used to access the GitHub API to retrieve information about the repository and to create releases automatically. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=Facebook+for+WooCommerce+Deployments).
+- `GITHUB_API_KEY`: used to access the GitHub API to retrieve information about the repository and to create releases automatically. These can be [generated on the Applications settings page](https://github.com/settings/tokens/new?scopes=gist,repo,user&description=Facebook+for+WooCommerce+Deployments).
 - `WP_SVN_USER`: the username of a WordPress.org user with permissions to commit changes to https://plugins.svn.wordpress.org/facebook-for-woocommerce/. Sake will ask for the password the first time that the user attempts to commit.
 - `SAKE_PRE_RELEASE_PATH`: a path to a directory where the zip files generated with `sake prerelease` should be stored (e.g. `~/Projects/prereleases`)
 
@@ -31,8 +32,10 @@ Run `composer install --no-dev` as a sanity check to confirm that your vendor di
 Then, deploy the new version with:
 
 ```
-npx sake deploy --deployAssets=0
+npm run deploy:sake
 ```
+
+This will build the necessary assets using Webpack, and then run the deploy process using `sake`.
 
 Check the [Configuration](https://github.com/skyverge/sake/wiki/Configuration) and [CLI Options](https://github.com/skyverge/sake/wiki/CLI-options) pages to learn more about how to control Sake.
 
