@@ -16,14 +16,17 @@ username = automattic
 store-passwords = no
 ```
 
+Also be aware that, in this guide, `X.X.X` is used as a placeholder for the _actual_ release version (e.g., `1.5.0`).
+
 ## Preparing the release
 
-1. Create a `release/X.X.X` branch based off `master`. Copy the URL for the branch from GitHub for use later (e.g. `https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X`)
+1. Create a `release/X.X.X` branch based off `master`. Copy the URL for the branch from GitHub for use later (e.g. `https://github.com/woocommerce/facebook-for-woocommerce/tree/release/1.5.0`)
 2. Ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version (note the header formatting difference in `readme.txt`)
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
-    * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`
+    * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`should be left untouched, and will be automatically replaced during the release process.
+    * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
 3. Using the URL from step 1, run `wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X`
-4. Validate that there are no errors generated from the `simulate` command.
+4. Confirm that there are no errors generated from the `simulate` command.
 
 ## Deploy
 
@@ -47,11 +50,11 @@ wr wporg:release --product_version=X.X.X --release https://github.com/woocommerc
 
 ## After deploy
 
-1. Confirm the release deployed correctly to [GitHub](https://href.li/?https://github.com/woocommerce/facebook-for-woocommerce/releases) and [WPORG](https://href.li/?https://wordpress.org/plugins/facebook-for-woocommerce/).
+1. Confirm the release deployed correctly to [GitHub](https://github.com/woocommerce/facebook-for-woocommerce/releases) and [WPORG](https://wordpress.org/plugins/facebook-for-woocommerce/).
     * Ensure you can download and install the latest release from WPORG and WCCOM. 
     * We’ve had an issue where the release tag (e.g. 2.6.1) wasn’t present in the svn `tags/` folder.
 2. Merge the release PR. 
 3. Close the release milestone.
 5. Publish any documentation updates relating to the release:
-    * [User documentation](https://href.li/?https://docs.woocommerce.com/document/facebook-for-woocommerce) 
-    * [Any changes to privacy/tracking](https://href.li/?https://woocommerce.com/usage-tracking/)
+    * [User documentation](https://docs.woocommerce.com/document/facebook-for-woocommerce) 
+    * [Any changes to privacy/tracking](https://woocommerce.com/usage-tracking/)
