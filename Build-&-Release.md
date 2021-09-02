@@ -16,7 +16,7 @@ username = automattic
 store-passwords = no
 ```
 
-Also be aware that, in this guide, `X.X.X` is used as a placeholder for the _actual_ release version (e.g., `1.5.0`).
+Also be aware that, in this guide, `X.X.X` is used as a placeholder but should be replaced with the _actual_ release version (e.g., `1.5.0`).
 
 ## Preparing the release
 
