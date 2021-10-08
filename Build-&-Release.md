@@ -30,6 +30,18 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 
 ## Deploy
 
+### Cautions :warning:
+
+Since the entry headings of *changelog.txt* are not in the usual WPORG format, using `woorelease` version ≤ **2.0.4** will cause [an issue when deploying to WPORG](https://github.com/woocommerce/facebook-for-woocommerce/issues/2087). The issue has been fixed in [woocommerce/woorelease#328](https://github.com/woocommerce/woorelease/pull/328), until it's released, please consider using woorelease `6a492b9abd379e8dc8f0e19807a39b4f6daa8720` or `develop` versions to avoid the issue. For example:
+
+```shell
+php woorelease.php release --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
+```
+
+And about how to detect and fix this deployment issue after running `woorelease`, please refer to the [After deploy section](#after-deploy) for troubleshooting instructions.
+
+---
+
 Deployment involves substituting the `simulate` command with the `release` command:
 
 ```shell
