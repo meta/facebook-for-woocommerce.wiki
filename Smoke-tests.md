@@ -22,12 +22,14 @@ Prerequisites: Facebook account, WooCommerce store with existing products and ca
     - Check the "Enable stock management" option
     - Go to a product and mark it as out of stock (Inventory > Manage stock. Quantity: `0`. Backorders `Do not allow`)
     - Save the product, then confirm on Facebook that the product now shows as out of stock.
-    - Bump the stock quantity to 20 in WooCommerce, and add some Facebook attributes (Age Group, Size, Gender and Facebook Price, for example).
+    - Bump the stock quantity to 20 in WooCommerce, and add some Facebook attributes (Facebook Description and Facebook Price, for example).
     - Save and confirm the product is back in stock on Facebook, and the attributes have been updated (click the product, and then "View More Fields").
 - Product Sets tab
     - Create a new set.
     - Add an existing category that has products.
     - Go to Facebook commerce > catalog > sets and confirm the set is there and has the expected products.
+    - Create a new set and add only the excluded category from above.
+    - Confirm that an `Empty Set` error is displayed.
 - Messenger tab
     - Enable messenger
     - Go to the public store and confirm the chat loads
