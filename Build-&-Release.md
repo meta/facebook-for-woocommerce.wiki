@@ -25,6 +25,15 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
     * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`should be left untouched, and will be automatically replaced during the release process.
     * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
+    * You can use `woorelease` to generate changelog entries from `master` branch:
+       ```
+       woorelease cl:generate --product_version=1.5.0 https://github.com/woocommerce/facebook-for-woocommerce/tree/master 
+       ```
+       If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
+       Copy the produced entries to the `changelog.txt` with the correct header.
+
+       :warning: Woorealese may [miss some entries](/woocommerce/woorelease/issues/325).
+
 3. Using the URL from step 1, run `wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X`
 4. Confirm that there are no errors generated from the `simulate` command.
 
@@ -32,7 +41,7 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 
 ### Cautions :warning:
 
-Since the entry headings of *changelog.txt* are not in the usual WPORG format, using `woorelease` version ≤ **2.0.4** will cause [an issue when deploying to WPORG](https://github.com/woocommerce/facebook-for-woocommerce/issues/2087). The issue has been fixed in [woocommerce/woorelease#328](https://github.com/woocommerce/woorelease/pull/328), until it's released, please consider using woorelease `6a492b9abd379e8dc8f0e19807a39b4f6daa8720` or `develop` versions to avoid the issue. For example:
+Since the entry headings of *changelog.txt* are not in the usual WPORG format, using `woorelease` version ≤ **2.0.4** will cause [an issue when deploying to WPORG](https://github.com/woocommerce/facebook-for-woocommerce/issues/2087). The issue has been fixed in [woocommerce/woorelease#328](328-gh-woocommerce/woorelease), until it's released, please consider using woorelease `6a492b9abd379e8dc8f0e19807a39b4f6daa8720` or `develop` versions to avoid the issue. For example:
 
 ```shell
 php woorelease.php release --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
