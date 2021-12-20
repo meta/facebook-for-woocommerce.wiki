@@ -27,7 +27,7 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
     * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
     * You can use `woorelease` to generate changelog entries from `master` branch:
        ```
-       woorelease cl:generate --product_version=1.5.0 https://github.com/woocommerce/facebook-for-woocommerce/tree/master 
+       woorelease cl:generate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/master 
        ```
        If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
        Copy the produced entries to the `changelog.txt` with the correct header.
