@@ -14,7 +14,9 @@ Prerequisites: Facebook account, WooCommerce store with existing products and ca
     - Change a variable product's name + price, and save.
     - Add a new product
         - Use the excluded category
-        - Confirm a warning notice pops up on the edit page, and then remove the excluded category.
+        - Confirm a warning notice pops up on the edit page when saving:  
+          "This product belongs to a category or tag that is excluded from the Facebook catalog sync"
+        - Choose not to save, then remove the excluded category.
     - Confirm that the changed product name and new product are synced to Facebook after saving.
     - Change the new product to Do Not Sync on Product Edit > Product Data > Facebook > "Unsync and delete".
     - After saving, confirm that it's no longer listed on Facebook.
