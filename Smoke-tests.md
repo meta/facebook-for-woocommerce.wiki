@@ -21,7 +21,7 @@ Prerequisites: Facebook account, WooCommerce store with existing products and ca
     - Change the new product to Do Not Sync on Product Edit > Product Data > Facebook > "Unsync and delete".
     - After saving, confirm that it's no longer listed on Facebook.
     - Go to WooCommerce > Settings > Products > Inventory. `wp-admin/admin.php?page=wc-settings&tab=products&section=inventory`
-    - Check the "Enable stock management" option
+    - Check the "Enable stock management" option and Save changes.
     - Go to a product and mark it as out of stock (Inventory > Manage stock. Quantity: `0`. Backorders `Do not allow`)
     - Save the product, then confirm on Facebook that the product now shows as out of stock.
     - Bump the stock quantity to 20 in WooCommerce, and add some Facebook attributes (Facebook Description and Facebook Price, for example).
