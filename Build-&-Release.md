@@ -20,14 +20,14 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 
 ## Preparing the release
 
-1. Create a `release/X.X.X` branch based off `master`. Copy the URL for the branch from GitHub for use later (e.g. `https://github.com/woocommerce/facebook-for-woocommerce/tree/release/1.5.0`)
+1. Create a `release/X.X.X` branch based off `develop`. Copy the URL for the branch from GitHub for use later (e.g. `https://github.com/woocommerce/facebook-for-woocommerce/tree/release/1.5.0`)
 2. Ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version (note the header formatting difference in `readme.txt`)
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
     * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`should be left untouched, and will be automatically replaced during the release process.
     * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
-    * You can use `woorelease` to generate changelog entries from `master` branch:
+    * You can use `woorelease` to generate changelog entries from `develop` branch:
        ```
-       woorelease cl:generate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/master 
+       woorelease cl:generate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/develop 
        ```
        If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
        Copy the produced entries to the `changelog.txt` with the correct header.
@@ -78,7 +78,7 @@ wr wporg:release --product_version=X.X.X --release https://github.com/woocommerc
         1. Check the version by `Stable tag` in [https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk/readme.txt](https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk/readme.txt) to see if the new release is committed to `trunk`
         1. If the above version is the same as the one just released, then you can make up the missed version tag by `svn cp https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk https://plugins.svn.wordpress.org/facebook-for-woocommerce/tags/X.X.X -m "Tagging version X.X.X"`. Please note that the `X.X.X` is used as a placeholder but should be replaced with the *actual* release version (e.g., `1.5.0`).
         1. Wait for a while, and the zip file should be able to download from: [https://downloads.wordpress.org/plugin/facebook-for-woocommerce.x.x.x.zip](https://downloads.wordpress.org/plugin/facebook-for-woocommerce.x.x.x.zip)
-2. Merge the release PR. 
+2. Create the PRs to merge the release branch into `trunk` and `develop`. 
 3. Close the release milestone.
 5. Publish any documentation updates relating to the release:
     * [User documentation](https://docs.woocommerce.com/document/facebook-for-woocommerce) 
