@@ -31,7 +31,8 @@ Prerequisites: Facebook account, WooCommerce store with existing products and ca
     - [ ] Add an existing category that has products.
     - [ ] Go to Facebook commerce > catalog > sets and confirm the set is there and has the expected products.
     - [ ] Create a new set and add only the excluded category from above.
-    - [ ] Confirm that an `Empty Set` error is displayed.
+    - [ ] Click on the new product set, and confirm that there is an error "Facebook for WooCommerce error: Cannot create an empty product set".
+    - [ ] Go to Facebook commerce > catalog > sets and confirm the new product set is not there.
 - [ ] Messenger tab
     - [ ] Enable messenger
     - [ ] Go to the public store and confirm the chat loads
