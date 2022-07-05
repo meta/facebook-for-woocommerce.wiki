@@ -4,7 +4,11 @@ After each step during testing, be sure to check the debug logs as well as the b
 
 Prerequisites: Facebook account, WooCommerce store with existing products and categories. (For example, see [Importing WooCommerce Sample Data](https://docs.woocommerce.com/document/importing-woocommerce-sample-data/)).
 
-Note: It seems like the plugin does not work very well with "External/Affiliate product", so when you are doing the following testing, the product and category mentioned below should not be related to "External/Affiliate product" (the product does not have a "Facebook" tab in the Edit Product > Product data section); "Simple product" or "Variable product" would work fine.
+Note:
+
+1. If you are creating a new Facebook account, you will need to wait one hour before you can proceed to create a new Facebook business account.
+
+2. It seems like the plugin does not work very well with "External/Affiliate product", so when you are doing the following testing, the product and category mentioned below should not be related to "External/Affiliate product" (the product does not have a "Facebook" tab in the Edit Product > Product data section); "Simple product" or "Variable product" would work fine.
 
 - [ ] Activate/deactivate the plugin.
 - [ ] Connect to a Facebook business account.
