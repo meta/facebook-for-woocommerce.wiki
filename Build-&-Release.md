@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Ensure you have `svn` installed on your system by running `which svn`. For macOS, `svn` can be installed (if missing) using `brew install svn`.
-* Ensure you have [Woorelease](https://github.com/woocommerce/woorelease/blob/develop/README.md) installed and configured.
+* Ensure you have [Woorelease](https://github.com/woocommerce/woorelease/blob/develop/README.md)**>`2.3.0`** installed and configured.
 
 In this guide, we will assume that the Woorelease script is aliased to `wr`.
 
@@ -25,14 +25,12 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
     * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`should be left untouched, and will be automatically replaced during the release process.
     * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
-    * You can use `woorelease` to generate changelog entries from `develop` branch:
+    * You can use `woorelease` to generate changelog entries:
        ```
-       woorelease cl:generate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/develop 
+       woorelease cl:generate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
        ```
        If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
        Copy the produced entries to the `changelog.txt` with the correct header.
-
-       :warning: Woorealese may [miss some entries](/woocommerce/woorelease/issues/325).
 
 3. Using the URL from step 1, run `wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X`
 4. Confirm that there are no errors generated from the `simulate` command.
