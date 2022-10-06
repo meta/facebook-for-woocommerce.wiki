@@ -42,3 +42,66 @@ Note:
 - [ ] Messenger tab
     - [ ] Enable messenger
     - [ ] Go to the public store and confirm the chat loads
+
+## Connect to Facebook Business Account
+
+### Prerequisites
+
+- [ ] You are not connected to Facebook.
+
+### Test
+
+- [ ] Business account details are shown after connecting to Facebook.
+- [ ] Page, Pixel and Business Account IDs are all present.
+- [ ] Catalog Name link is present and links to Facebook Catalog.
+
+### Details
+
+Open Marketing > Facebook >> Connection and make sure you are not yet connected to Facebook. If you are, please disconnect first.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194329234-0c06b9fa-8bda-407f-96e2-f1667b26c028.png">
+
+Click Get Started (blue button) to start Facebook connection process. Follow official documentation regarding connection process which can be found here [Getting Started](https://woocommerce.com/document/facebook-for-woocommerce/#getting-started)
+
+After connecting to Facebook Business Account you should see the page filled with data from your account.
+Page, Pixel and Business Account must display corresponding IDs. Catalog name must be clickable and link to Facebook Catalog.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194329629-c00b036b-d5b7-40be-b96e-b943ef7d760a.png">
+
+## Product sync
+
+### Test
+
+- [ ] Clicking "Sync products" syncs products to Facebook Catalog.
+- [ ] Excluding a Category will exclude products from the category being synced to Facebook Catalog and show the popup.
+- [ ] New products added to the excluded Category aren't synced to Facebook Catalog.
+
+### Details
+
+Open Marketing > Facebook >> Product sync
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194391934-a59e8353-0f58-4db3-a249-b99f7454cbf2.png">
+
+Pick a Category to exclude products from.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194392515-508dd3c6-2e69-425c-ae31-47d5cff57518.png">
+
+If you have products from the selected category already synced to Facebook, the message should appear.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194393640-0c44dfc3-63a6-4f6f-807b-ed9f35d9ddc4.png">
+
+## Edit Simple Product
+
+### Prerequisites
+
+- [ ] Facebook Catalog synced Simple Product
+
+### Test
+
+- [ ] Editing product name will sync the name to Facebook Catalog.
+
+### Details
+
+Open Products > All Products
+
+<img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194394937-21592e68-c734-430e-b5c4-d6f8cb5d290a.png">
