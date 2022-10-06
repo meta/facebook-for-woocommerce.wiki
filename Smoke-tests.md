@@ -94,14 +94,19 @@ If you have products from the selected category already synced to Facebook, the 
 
 ### Prerequisites
 
-- [ ] Facebook Catalog synced Simple Product
+- [ ] A Simple Product synced to Facebook Catalog.
 
 ### Test
 
-- [ ] Editing product name will sync the name to Facebook Catalog.
+- [ ] Editing the product name will sync the change to Facebook Catalog.
 
 ### Details
 
-Open Products > All Products
+Open Products > All Products. You should see some products synced to Facebook from the previous steps (when testing Marketing > Facebook >> Product sync). If not, choose any of Simple Products you have in your Catalog and sync it to Facebook Catalog.
 
 <img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194394937-21592e68-c734-430e-b5c4-d6f8cb5d290a.png">
+
+Syncing Simple Product to Facebook Catalog.
+
+<img width="1728" alt="Fullscreen_06_10_2022__22_04" src="https://user-images.githubusercontent.com/9010963/194397490-e9f7981d-b680-479d-af31-7ccb1519904b.png">
+
