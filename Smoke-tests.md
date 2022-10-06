@@ -74,7 +74,7 @@ Page, Pixel and Business Account must display corresponding IDs. Catalog name mu
 
 - [ ] Clicking "Sync products" syncs products to Facebook Catalog.
 - [ ] Excluding a Category will exclude products from the category being synced to Facebook Catalog and show the popup.
-- [ ] New products added to the excluded Category aren't synced to Facebook Catalog.
+- [ ] New products added to the excluded Category aren't synced to Facebook Catalog and the message is shown.
 
 ### Details
 
@@ -89,6 +89,10 @@ Pick a Category to exclude products from.
 If you have products from the selected category already synced to Facebook, the message should appear.
 
 <img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194393640-0c44dfc3-63a6-4f6f-807b-ed9f35d9ddc4.png">
+
+Trying to sync a product from the excluded category will show the message and the product will not be synced to Facebook Catalog.
+
+<img width="1728" alt="Fullscreen_06_10_2022__22_37" src="https://user-images.githubusercontent.com/9010963/194403809-01c5acb2-cba8-4175-8091-72ba2284d558.png">
 
 ## Edit Simple Product
 
