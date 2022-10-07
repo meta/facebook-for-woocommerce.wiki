@@ -102,15 +102,35 @@ Trying to sync a product from the excluded category will show the message and th
 
 ### Test
 
-- [ ] Editing the product name will sync the change to Facebook Catalog.
+- [ ] Edited the product name and description will sync to Facebook Catalog.
+- [ ] Edited product price will sync to Facebook Catalog.
+- [ ] Setting Facebook price will sync to Facebook Catalog.
+- [ ] Enable stock management and set stock to 0. Updating product should remove 0 stock product from Facebook Catalog.
 
 ### Details
 
-Open Products > All Products. You should see some products synced to Facebook from the previous steps (when testing Marketing > Facebook >> Product sync). If not, choose any of Simple Products you have in your Catalog and sync it to Facebook Catalog.
+Edit name and description and watch them change at Facebook.
 
-<img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194394937-21592e68-c734-430e-b5c4-d6f8cb5d290a.png">
+<img width="1728" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194547361-7d79f3be-821d-47f2-bc12-9e76a647154d.png">
 
-Syncing Simple Product to Facebook Catalog.
+#### Change product price and Update the product.
 
-<img width="1728" alt="Fullscreen_06_10_2022__22_04" src="https://user-images.githubusercontent.com/9010963/194397490-e9f7981d-b680-479d-af31-7ccb1519904b.png">
+<img width="1228" alt="Cursor_and_Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194550406-b4fdccf1-bfc1-4196-8bf5-dcd6a4c0189c.png">
+
+#### Set Facebook specific price and Update the product.
+
+Set Facebook Price and Update the product.
+
+<img width="1227" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194551768-745b803c-c32c-41fe-beb0-a117fd5da2fc.png">
+
+See the product price updated on Facebook.
+
+<img width="972" alt="Default_placeholder_product___Facebook" src="https://user-images.githubusercontent.com/9010963/194551791-1e3350e0-8717-4a82-8065-4781c0a77e25.png">
+
+#### Enable stock management and set stock quantity to 0.
+
+After enabling stock management and setting stock to 0, updated product must be removed from Facebook Catalog.
+
+<img width="1228" alt="Cursor_and_Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194551897-571f2698-58b2-4be5-81bc-3e692ade679b.png">
+
 
