@@ -47,24 +47,27 @@ Note:
 
 ### Prerequisites
 
-- [ ] You are not connected to Facebook.
+- [ ] Facebook is not connected.
 
 ### Test
 
-- [ ] Business account details are shown after connecting to Facebook.
-- [ ] Page, Pixel and Business Account IDs are all present.
+- [ ] Business account details are shown after connecting to Facebook and aren't empty.
 - [ ] Catalog Name link is present and links to Facebook Catalog.
 
 ### Details
 
-Open Marketing > Facebook >> Connection and make sure you are not yet connected to Facebook. If you are, please disconnect first.
+#### Business account details are shown after connecting to Facebook and aren't empty.
 
 <img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194329234-0c06b9fa-8bda-407f-96e2-f1667b26c028.png">
 
 Click Get Started (blue button) to start Facebook connection process. Follow official documentation regarding connection process which can be found here [Getting Started](https://woocommerce.com/document/facebook-for-woocommerce/#getting-started)
 
 After connecting to Facebook Business Account you should see the page filled with data from your account.
-Page, Pixel and Business Account must display corresponding IDs. Catalog name must be clickable and link to Facebook Catalog.
+Page, Pixel and Business Account must display corresponding IDs. 
+
+#### Catalog Name link is present and links to Facebook Catalog.
+
+Catalog section contains a link which represents Facebook Catalog name and links to Facebook Catalog.
 
 <img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194329629-c00b036b-d5b7-40be-b96e-b943ef7d760a.png">
 
