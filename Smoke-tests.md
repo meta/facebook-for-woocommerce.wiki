@@ -124,7 +124,7 @@ Trying to sync a product from the excluded category will show the message and th
 - [ ] Edited the product name and description will sync to Facebook Catalog.
 - [ ] Edited product price will sync to Facebook Catalog.
 - [ ] Facebook price will sync to Facebook Catalog and overwrite the regular price.
-- [ ] 0 stock quantity should remove a product from Facebook Catalog.
+- [ ] Zero stock quantity should remove a product from Facebook Catalog.
 - [ ] Positive stock quantity should put the product back to Facebook Catalog.
 - [ ] 'Do not sync' a product and confirm it is removed from Facebook Catalog.
 
@@ -148,7 +148,7 @@ See the product price updated on Facebook.
 
 <img width="972" alt="Default_placeholder_product___Facebook" src="https://user-images.githubusercontent.com/9010963/194551791-1e3350e0-8717-4a82-8065-4781c0a77e25.png">
 
-#### 0 stock quantity should remove a product from Facebook Catalog.
+#### Zero stock quantity should remove a product from Facebook Catalog.
 
 After enabling stock management and setting stock to 0, updated product must be removed from Facebook Catalog.
 
