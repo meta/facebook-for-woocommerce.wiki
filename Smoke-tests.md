@@ -104,20 +104,21 @@ Trying to sync a product from the excluded category will show the message and th
 
 - [ ] Edited the product name and description will sync to Facebook Catalog.
 - [ ] Edited product price will sync to Facebook Catalog.
-- [ ] Setting Facebook price will sync to Facebook Catalog.
-- [ ] Enable stock management and set stock to 0. Updating product should remove 0 stock product from Facebook Catalog.
+- [ ] Facebook price will sync to Facebook Catalog and overwrite the regular price.
+- [ ] Updating 0 stock quantity product should remove product from Facebook Catalog.
+- [ ] Updating stock quantity to a positive number should put the product back to Facebook Catalog.
 
 ### Details
 
-Edit name and description and watch them change at Facebook.
+#### Edited the product name and description will sync to Facebook Catalog.
 
 <img width="1728" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194547361-7d79f3be-821d-47f2-bc12-9e76a647154d.png">
 
-#### Change product price and Update the product.
+#### Edited product price will sync to Facebook Catalog.
 
 <img width="1228" alt="Cursor_and_Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194550406-b4fdccf1-bfc1-4196-8bf5-dcd6a4c0189c.png">
 
-#### Set Facebook specific price and Update the product.
+#### Facebook price will sync to Facebook Catalog and overwrite the regular price.
 
 Set Facebook Price and Update the product.
 
@@ -127,10 +128,34 @@ See the product price updated on Facebook.
 
 <img width="972" alt="Default_placeholder_product___Facebook" src="https://user-images.githubusercontent.com/9010963/194551791-1e3350e0-8717-4a82-8065-4781c0a77e25.png">
 
-#### Enable stock management and set stock quantity to 0.
+#### Updating 0 stock quantity product should remove product from Facebook Catalog.
 
 After enabling stock management and setting stock to 0, updated product must be removed from Facebook Catalog.
 
 <img width="1228" alt="Cursor_and_Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194551897-571f2698-58b2-4be5-81bc-3e692ade679b.png">
 
+See the product missing from Facebook Catalog.
 
+<img width="1728" alt="Facebook" src="https://user-images.githubusercontent.com/9010963/194553963-0a8a1966-28a3-4c98-9962-0e7e86d31975.png">
+
+And Facebook product Sync box change from 
+
+<img width="294" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554582-3279056f-93a2-43b2-91c5-4af283c57ad0.png">
+
+To
+
+<img width="292" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554678-172969d6-44c3-4638-b1b2-14e40c8fffd0.png">
+
+#### Updating stock quantity to a positive number should put the product back to Facebook Catalog.
+
+<img width="1227" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554159-63113e6f-0407-4995-bf65-3c6db564a8da.png">
+
+And Facebook product Sync box change from 
+
+<img width="292" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554678-172969d6-44c3-4638-b1b2-14e40c8fffd0.png">
+
+To
+
+<img width="294" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554582-3279056f-93a2-43b2-91c5-4af283c57ad0.png">
+
+Clicking Facebook ID link will open Facebook Product page with the product present on it. Keep in mind when you change stock quantity from 0 to some positive number and Update the product the product Facebook ID changes.
