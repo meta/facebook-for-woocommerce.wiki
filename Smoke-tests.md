@@ -219,3 +219,36 @@ Go to Facebook Commerce Manager and check Catalog Set to see if the set was sync
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195005677-05c6ca54-db58-4ba7-ba1c-eb8cf51a68f0.png">
 
+#### Facebook Set from excluded Category does not sync to Facebook.
+
+Exclude a Category from Product sync.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006398-862a3fe0-f581-4979-8da3-d2475a3e53c2.png">
+
+If you had product from the Category synced to Facebook you will see the prompt to Exclude them from sync while saving.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006524-9b163be4-dc76-4e57-a3e5-cf2193473da2.png">
+
+Successfully saved.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006579-4e5d3364-b321-483f-a498-2b2d5959b15d.png">
+
+Create a Set from the Category we have excluded.
+
+<img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006775-c1157422-9f5f-437b-befa-4da6acc77323.png">
+
+You should see an alert message on a page
+
+<img width="448" alt="wordpress-facebook_ddev_site_says" src="https://user-images.githubusercontent.com/9010963/195006875-e8abe23c-d93d-4bf4-afa7-937f836bf79f.png">
+
+And the Set created.
+
+<img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006938-2b2a85ca-0826-46ef-98aa-44e0f21939f3.png">
+
+Make sure Facebook Commerce Manager does not have the set synced to Facebook.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195007034-766dcaa3-359a-4c51-b3e9-d7d30dd91fa5.png">
+
+
+
+
