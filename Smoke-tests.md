@@ -113,7 +113,7 @@ Trying to sync a product from the excluded category will show the message and th
 
 <img width="1728" alt="Fullscreen_06_10_2022__22_37" src="https://user-images.githubusercontent.com/9010963/194403809-01c5acb2-cba8-4175-8091-72ba2284d558.png">
 
-## Edit Simple Product
+## Simple Product
 
 ### Prerequisites
 
@@ -193,3 +193,29 @@ You should see a popup
 Clicking 'Remove from sync and delete' and updating the product after should make the product missing from Facebook Catalog Items.
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/194582726-de337b6b-ebbc-4855-96c0-e67d46bd150a.png">
+
+## Product Set
+
+### Prerequisites
+
+- [ ] Category with products.
+
+### Test
+
+- [ ] Facebook Set from a Category syncs to Facebook.
+- [ ] Facebook Set from excluded Category does not sync to Facebook.
+
+### Details
+
+#### Facebook Set from a Category syncs to Facebook.
+
+Make sure you have a Category with products.
+
+<img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195005291-482f7895-04d5-4d28-b80d-5eb626f70d31.png">
+
+<img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195005388-8b4b3e1a-8f86-4c00-863f-037e6bc74027.png">
+
+Go to Facebook Commerce Manager and check Catalog Set to see if the set was synced to Facebook.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195005677-05c6ca54-db58-4ba7-ba1c-eb8cf51a68f0.png">
+
