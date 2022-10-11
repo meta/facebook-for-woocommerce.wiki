@@ -254,7 +254,7 @@ Make sure Facebook Commerce Manager does not have the set synced to Facebook.
 
 ## Messenger
 
-### Tests
+### Test
 
 - [ ] Enable Messenger and confirm the chat widget loads.
 - [ ] Disable Messenger and confirm no chat widget present.
