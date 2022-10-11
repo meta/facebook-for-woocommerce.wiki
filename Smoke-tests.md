@@ -198,12 +198,15 @@ Clicking 'Remove from sync and delete' and updating the product after should mak
 
 ### Prerequisites
 
-- [ ] Category with products.
+- [ ] A Category with products synced to Facebook.
+- [ ] A Category with produces not synced to Facebook.
+- [ ] A Category with produces either synced, partially synced or not synced to Facebook.
 
 ### Test
 
 - [ ] Facebook Set from a Category syncs to Facebook.
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
+- [ ] Facebook Set from a Category with no products synced to Facebook.
 
 ### Details
 
@@ -249,6 +252,18 @@ Make sure Facebook Commerce Manager does not have the set synced to Facebook.
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195007034-766dcaa3-359a-4c51-b3e9-d7d30dd91fa5.png">
 
+## Known Issues 
 
+### Facebook Set from a Category with no products synced to Facebook syncs products to Facebook.
 
+Having a Category with no products synced 
 
+<img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195008575-9c62b0e7-57ef-4221-8694-7711c80d16dd.png">
+
+You should see an alert message
+
+<img width="448" alt="wordpress-facebook_ddev_site_says" src="https://user-images.githubusercontent.com/9010963/195008632-983a4c44-40b3-43d5-8d62-ebf6c89fa23d.png">
+
+But Facebook Product Set created and products synced to Facebook.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195009600-41f0525e-33d2-4155-afc6-67c31f8e44df.png">
