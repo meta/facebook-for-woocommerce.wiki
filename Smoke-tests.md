@@ -240,7 +240,7 @@ Create a Set from the Category we have excluded.
 
 <img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195006775-c1157422-9f5f-437b-befa-4da6acc77323.png">
 
-You should see an alert message on a page
+You should see an alert message on a page.
 
 <img width="448" alt="wordpress-facebook_ddev_site_says" src="https://user-images.githubusercontent.com/9010963/195006875-e8abe23c-d93d-4bf4-afa7-937f836bf79f.png">
 
@@ -252,15 +252,52 @@ Make sure Facebook Commerce Manager does not have the set synced to Facebook.
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195007034-766dcaa3-359a-4c51-b3e9-d7d30dd91fa5.png">
 
+## Messenger
+
+### Tests
+
+- [ ] Enable Messenger and confirm the chat widget loads.
+- [ ] Disable Messenger and confirm no chat widget present.
+
+### Details
+
+#### Enable Messenger and confirm the chat widget loads.
+
+Check the box and Save changes.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195013218-a42b76e4-ea2e-4ae3-8910-106c173e4140.png">
+
+Successfully enabled Messenger will show some details on a page.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195014284-6900f673-8c2d-48c8-b510-ece7b484f87b.png">
+
+Open public store and check Messenger widget loads (bottom right).
+
+<img width="1728" alt="Products_–_WordPress-Facebook" src="https://user-images.githubusercontent.com/9010963/195014641-72a594e8-4590-4702-a5c0-8ab33a64d3de.png">
+
+#### Disable Messenger and confirm no chat widget present.
+
+Uncheck the box and hit Save changes.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195015337-b9d1bfa5-25f3-40a7-9464-c66fcbefaf76.png">
+
+You will see a page with settings saved and no Messenger details present on it.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195015538-4c872042-131a-41d9-865b-70c084e3714e.png">
+
+Confirm public store pages do not have Messenger widget (bottom right).
+
+<img width="1728" alt="Products_–_WordPress-Facebook" src="https://user-images.githubusercontent.com/9010963/195015686-bb3f9e04-a1e9-4049-beb2-bf5183ce7ec3.png">
+
 ## Known Issues 
 
 ### Facebook Set from a Category with no products synced to Facebook syncs products to Facebook.
 
-Having a Category with no products synced 
+Having a Category with no products synced.
 
 <img width="1728" alt="FB_Product_Sets_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195008575-9c62b0e7-57ef-4221-8694-7711c80d16dd.png">
 
-You should see an alert message
+You should see an alert message.
 
 <img width="448" alt="wordpress-facebook_ddev_site_says" src="https://user-images.githubusercontent.com/9010963/195008632-983a4c44-40b3-43d5-8d62-ebf6c89fa23d.png">
 
