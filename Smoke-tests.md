@@ -113,6 +113,28 @@ Trying to sync a product from the excluded category will show the message and th
 
 <img width="1728" alt="Fullscreen_06_10_2022__22_37" src="https://user-images.githubusercontent.com/9010963/194403809-01c5acb2-cba8-4175-8091-72ba2284d558.png">
 
+## New Product
+
+### Test
+
+- [ ] Adding new product to Facebook Product sync excluded Category should show a message.
+
+### Details
+
+#### Adding new product to Facebook Product sync excluded Category should show a message.
+
+Exclude a Category from Facebook Product sync.
+
+<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195019771-c07cac81-ad19-4237-b1c9-ad4c0c0bd03e.png">
+
+Add a new product to the one of Facebook Product sync excluded categories.
+
+<img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195019489-b77ca8b1-6963-4f63-b75b-9281e64f011c.png">
+
+You should see a message suggesting to Go to Settings and enable the Category for Facebook Product sync.
+
+<img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195019919-e9c32f45-1739-474d-adf9-548a45ab8b80.png">
+
 ## Simple Product
 
 ### Prerequisites
