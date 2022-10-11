@@ -113,15 +113,15 @@ Trying to sync a product from the excluded category will show the message and th
 
 <img width="1728" alt="Fullscreen_06_10_2022__22_37" src="https://user-images.githubusercontent.com/9010963/194403809-01c5acb2-cba8-4175-8091-72ba2284d558.png">
 
-## New Product
+## New Simple Product
 
 ### Test
 
-- [ ] Adding new product to Facebook Product sync excluded Category should show a message.
+- [ ] Adding new Simple Product to Facebook Product sync excluded Category should show a message.
 
 ### Details
 
-#### Adding new product to Facebook Product sync excluded Category should show a message.
+#### Adding new Simple Product to Facebook Product sync excluded Category should show a message.
 
 Exclude a Category from Facebook Product sync.
 
@@ -134,6 +134,46 @@ Add a new product to the one of Facebook Product sync excluded categories.
 You should see a message suggesting to Go to Settings and enable the Category for Facebook Product sync.
 
 <img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195019919-e9c32f45-1739-474d-adf9-548a45ab8b80.png">
+
+## New Variable Product
+
+### Test
+
+- [ ] Adding new Variable Product with attributes should sync to Facebook.
+
+### Details
+
+#### Adding new Variable Product with attributes should sync to Facebook.
+
+Create Variable Product with attributes.
+
+<img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195031974-2bfd560a-6c19-4a1d-a0ec-281060f3ae08.png">
+
+With attributes and use those attributes to create product variations.
+
+<img width="1229" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195032066-cc9983e2-6157-40a2-9845-c05471ae96e7.png">
+
+<img width="1231" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195032390-25f31b41-3d05-4442-9c45-3169cbb9732c.png">
+
+See three product variations were created.
+
+<img width="1232" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195032516-77823ed4-b9ce-447f-86ad-e790de9a9047.png">
+
+Set each variation Regular price and Save changes.
+
+<img width="1230" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195032847-10216bd4-0400-49bf-80e0-788f662ab090.png">
+
+Publish the Product and see Facebook Product Sync right box with Facebook details for the product.
+
+<img width="299" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195033329-fca4abeb-0b01-4bbf-8ec3-810f41fe9d5f.png">
+
+<img width="300" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195033291-c06e0656-a04e-49b6-8717-ebfd4bf42868.png">
+
+Note that product variation IDs are updates in async manner and there is a delay. Refresh the page to see variation ids.
+
+Check Facebook Commerce Manager Catalog Items to find the variable product.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195035097-d2a107b3-183f-4a47-b30f-8d2e9206f89c.png">
 
 ## Simple Product
 
