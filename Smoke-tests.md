@@ -194,6 +194,24 @@ Clicking 'Remove from sync and delete' and updating the product after should mak
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/194582726-de337b6b-ebbc-4855-96c0-e67d46bd150a.png">
 
+## Simple Virtual Product
+
+### Test
+
+- [ ] Sync virtual product will sync and hide the product on Facebook.
+
+### Details
+
+#### Sync virtual product will sync and hide the product on Facebook.
+
+Check virtual product, select Include in Facebook sync bulk action and hit Apply.
+
+<img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195016597-469d9b3d-2405-4ebf-a33f-6bf918093ff6.png">
+
+You should see a message with a reference to Facebook Commerce Policies saying virtual products are not allowed to be sold on Facebook. But the product was still synced but hidden to Facebook.
+
+<img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195017054-8b4c96e3-40d8-43cc-be6b-33bf9961c013.png">
+
 ## Product Set
 
 ### Prerequisites
