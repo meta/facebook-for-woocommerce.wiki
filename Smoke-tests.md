@@ -117,9 +117,24 @@ Trying to sync a product from the excluded category will show the message and th
 
 ### Test
 
+- [ ] Adding new Simple Product should sync the product to Facebook.
 - [ ] Adding new Simple Product to Facebook Product sync excluded Category should show a message.
 
 ### Details
+
+#### Adding new Simple Product should sync the product to Facebook.
+
+Create new product and fill the required fields.
+
+<img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195037386-4cd6bc16-899d-4250-a3f9-336720c7577a.png">
+
+Publish the product and see Facebook Product Sync box on the right has Facebook product ID.
+
+<img width="294" alt="Edit_product_“New_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195037619-029939e5-e83a-489e-bdb7-7926f588c5ae.png">
+
+Open Facebook Commerce Manager and see the product synced.
+
+<img width="1728" alt="_1__WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195037871-925655d1-54ca-4058-87bc-4961f0c139ee.png">
 
 #### Adding new Simple Product to Facebook Product sync excluded Category should show a message.
 
