@@ -384,6 +384,56 @@ Confirm public store pages do not have Messenger widget (bottom right).
 
 <img width="1728" alt="Products_–_WordPress-Facebook" src="https://user-images.githubusercontent.com/9010963/195015686-bb3f9e04-a1e9-4049-beb2-bf5183ce7ec3.png">
 
+## Product Feed
+
+### Prerequisites
+
+- [ ] At least one product synced to Facebook with a status of `Sync and show` or `Sync and hide`.
+
+### Test
+
+- [ ] Check Product feed file exists.
+- [ ] Check Product Feed has all the products synced to Facebook.
+- [ ] Update one of the products and check the changes populated to the feed file.
+
+### Details
+
+#### Check Product feed file exists.
+
+Open WordPress folder `wp-content/uploads/facebook_for_woocommerce` and look for a file named `product_catalog_<random hash string>.csv` e.g. `wp-content/uploads/facebook_for_woocommerce/product_catalog_2b933dea049cb549c51110024d97d8c4.csv`
+
+If file does not exist, run `wc_facebook_regenerate_feed` action to create it.
+
+<img width="1728" alt="WooCommerce_status_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195320548-b3569495-1e4a-4167-858b-760cd9dbd899.png">
+
+#### Check Product Feed has all the products synced to Facebook.
+
+Compare your products with the Product Feed file to make sure all the product were put into it.
+
+<img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195321007-e0c21492-4941-4c78-b26e-8c67ec15f1bf.png">
+
+Feed file must contain all the products with `Sync and show` and `Sync and hide` Facebook statuses.
+
+<img width="1728" alt="wordpress-facebook_–_product_catalog_2b933dea049cb549c51110024d97d8c4_csv" src="https://user-images.githubusercontent.com/9010963/195311717-dd43bbef-3fd8-416a-bd77-36da9a4b80e6.png">
+
+Feed file status column example.
+
+<img width="728" alt="Cursor_and_wordpress-facebook_–_product_catalog_2b933dea049cb549c51110024d97d8c4_csv" src="https://user-images.githubusercontent.com/9010963/195321328-73074405-cf57-4a0f-ad7d-20d8e6696035.png">
+
+Products status example. Note `Sync and hide` corresponds to `hide` in the feed file.
+
+<img width="523" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195321467-9292a9e4-201b-464d-835f-ed1b5779c05f.png">
+
+#### Update one of the products and check the changes populate to the feed file.
+
+Edit one of the products and change the description.
+
+<img width="1728" alt="Edit_product_“New_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195354857-020c33e0-861e-4603-ac72-c68cd887f0ec.png">
+
+Update the product, run `wc_facebook_regenerate_feed ` action and check the feed file again. You should see the corresponding product description changed.
+
+<img width="1728" alt="wordpress-facebook_–_product_catalog_2b933dea049cb549c51110024d97d8c4_csv" src="https://user-images.githubusercontent.com/9010963/195355314-28b7b2e8-003e-4f97-bde2-1a33413133aa.png">
+
 ## Known Issues 
 
 ### Facebook Set from a Category with no products synced to Facebook syncs products to Facebook.
