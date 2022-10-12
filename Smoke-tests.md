@@ -289,6 +289,40 @@ You should see a message with a reference to Facebook Commerce Policies saying v
 
 <img width="1728" alt="Products_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195017054-8b4c96e3-40d8-43cc-be6b-33bf9961c013.png">
 
+## Variable Product
+
+### Prerequisites
+
+- [ ] Facebook synced Variable Product.
+
+### Test
+
+- [ ] Adding product variations from multiple product attributes should sync to Facebook.
+
+### Details
+
+#### Adding product variations from multiple product attributes should sync to Facebook.
+
+Add multiple product attributes e.g. Size and Colour.
+
+<img width="1233" alt="Cursor_and_Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195431785-7a27f0c7-898a-4567-81b8-8cdba30d73de.png">
+
+Map product to a Google Product Category e.g. Clothing. Just select the category, all the category specific attributes leave them as is.
+
+<img width="1229" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195431985-b0b1f974-6c1b-414e-ac8d-49eb890b576e.png">
+
+Create some product variations. And set each variation a Regular price, so it could be synced to Facebook.
+
+<img width="1233" alt="Cursor_and_Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195432264-bce7ffae-10f8-4726-bd7b-a64a973da10c.png">
+
+Update the product and note Facebook Product Sync box.
+
+<img width="301" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195432581-ad7dec47-4c83-4cd6-a28a-96ab91da5cee.png">
+
+Check synced product have attributes synced and variations created.
+
+<img width="1728" alt="New_variable_product___Facebook" src="https://user-images.githubusercontent.com/9010963/195432776-31bfdf10-c251-4008-92da-ea88c8c8b5ff.png">
+
 ## Product Set
 
 ### Prerequisites
