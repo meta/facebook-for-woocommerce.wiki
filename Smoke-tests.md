@@ -298,6 +298,8 @@ You should see a message with a reference to Facebook Commerce Policies saying v
 ### Test
 
 - [ ] Adding product variations from multiple product attributes should sync to Facebook.
+- [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
+- [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
 
 ### Details
 
@@ -322,6 +324,26 @@ Update the product and note Facebook Product Sync box.
 Check synced product have attributes synced and variations created.
 
 <img width="1728" alt="New_variable_product___Facebook" src="https://user-images.githubusercontent.com/9010963/195432776-31bfdf10-c251-4008-92da-ea88c8c8b5ff.png">
+
+#### Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
+
+Enable `Manage stock?` at one of the product variations and set `Stock quantity` to zero.
+
+<img width="1231" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195827356-4dbd6ebd-741f-4743-9442-663e39f02b58.png">
+
+Update the product and watch out of stock variations removed from Facebook.
+
+[[TODO: IMAGE HERE]]
+
+#### Managing stock for variable product at product level should remove the product and all its variations from Facebook.
+
+Enable stock management at product level. And set Stock quantity to zero.
+
+<img width="1232" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195833974-412f0fe9-0200-4a2c-a8f7-2712d5a08305.png">
+
+See the product removed from Facebook Catalog.
+
+[[TODO: IMAGE HERE]]
 
 ## Product Set
 
