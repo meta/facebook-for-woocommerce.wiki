@@ -42,6 +42,109 @@ Note:
 - [ ] Messenger tab
     - [ ] Enable messenger
     - [ ] Go to the public store and confirm the chat loads
+## Test list
+
+### Connect to Facebook Business Account
+
+#### Prerequisites
+
+- [ ] Facebook is not connected.
+
+#### Tests
+
+- [ ] Business account details are shown after connecting to Facebook and aren't empty.
+- [ ] Catalog Name link is present and links to Facebook Catalog.
+
+### Product sync
+
+#### Tests
+
+- [ ] Clicking "Sync products" syncs products to Facebook Catalog.
+- [ ] Excluding a Category will exclude products from the category being synced to Facebook Catalog and show the popup.
+- [ ] New products added to the excluded Category aren't synced to Facebook Catalog and the message is shown.
+
+### New Simple Product
+
+#### Tests
+
+- [ ] Adding new Simple Product should sync the product to Facebook.
+- [ ] Adding new Simple Product to Facebook Product sync excluded Category should show a message.
+
+### New Variable Product
+
+#### Tests
+
+- [ ] Adding new Variable Product with attributes should sync to Facebook.
+
+### Simple Product
+
+#### Prerequisites
+
+- [ ] A Simple Product synced to Facebook Catalog.
+
+#### Tests
+
+- [ ] Edited the product name and description will sync to Facebook Catalog.
+- [ ] Edited product price will sync to Facebook Catalog.
+- [ ] Facebook price will sync to Facebook Catalog and overwrite the regular price.
+- [ ] Zero stock quantity should remove a product from Facebook Catalog.
+- [ ] Positive stock quantity should put the product back to Facebook Catalog.
+- [ ] 'Do not sync' a product and confirm it is removed from Facebook Catalog.
+
+### Simple Virtual Product
+
+#### Tests
+
+- [ ] Sync virtual product will sync and hide the product on Facebook.
+
+### Variable Product
+
+#### Prerequisites
+
+- [ ] Facebook synced Variable Product.
+
+#### Tests
+
+- [ ] Adding product variations from multiple product attributes should sync to Facebook.
+- [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
+- [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
+
+### Product Set
+
+#### Prerequisites
+
+- [ ] A Category with products synced to Facebook.
+- [ ] A Category with produces not synced to Facebook.
+- [ ] A Category with produces either synced, partially synced or not synced to Facebook.
+
+#### Tests
+
+- [ ] Facebook Set from a Category syncs to Facebook.
+- [ ] Facebook Set from excluded Category does not sync to Facebook.
+- [ ] Facebook Set from a Category with no products synced to Facebook.
+
+### Messenger
+
+#### Tests
+
+- [ ] Enable Messenger and confirm the chat widget loads.
+- [ ] Disable Messenger and confirm no chat widget present.
+
+### Product Feed
+
+#### Prerequisites
+
+- [ ] At least one product synced to Facebook with a status of `Sync and show` or `Sync and hide`.
+
+#### Tests
+
+- [ ] Check Product feed file exists.
+- [ ] Check Product Feed has all the products synced to Facebook.
+- [ ] Update one of the products and check the changes populated to the feed file.
+
+
+***
+
 
 ## Connect to Facebook Business Account
 
