@@ -81,8 +81,9 @@ Use the list below as a short reference and/or copy it and use as a checklist wh
 
 - [ ] Adding product variations from multiple product attributes should sync to Facebook.
 - [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
+- [ ] [FAILING] Managing stock for a variation and setting stock quantity to a positive non-zero value should add the product variation to Facebook Catalog Items.
 - [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
-- [ ] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
+- [ ] [FAILING] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
 
 ### Product Set
 
