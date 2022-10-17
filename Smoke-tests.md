@@ -378,8 +378,9 @@ You should see a message with a reference to Facebook Commerce Policies saying v
 
 - [ ] Adding product variations from multiple product attributes should sync to Facebook.
 - [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
+- [ ] [FAILING] Managing stock for a variation and setting stock quantity to a positive non-zero value should add the product variation to Facebook Catalog Items.
 - [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
-- [ ] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
+- [ ] [FAILING] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
 
 ### Details
 
@@ -414,6 +415,22 @@ Enable `Manage stock?` at one of the product variations and set `Stock quantity`
 Update the product and watch out of stock variations removed from Facebook.
 
 [[TODO: IMAGE HERE]]
+
+#### Managing stock for a variation and setting stock quantity to a positive non-zero value should add the product variation to Facebook Catalog Items.
+
+Make sure you have a variable product with some of its variations with `Out of stock` status.
+
+<img width="300" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/196142527-b30193ea-3689-48a4-8354-55fe2826393c.png">
+
+Facebook Commerce Manager Catalog Item have two corresponding variation of the product synced.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/196142868-6a69a738-a69d-4292-a866-e06022bd384c.png">
+
+Enable stock for another product variation and Update the product.
+
+[[TODO IMAGE]]
+
+See the variation appear to Facebook Commerce Manager Catalog Item.
 
 #### Managing stock for variable product at product level should remove the product and all its variations from Facebook.
 
