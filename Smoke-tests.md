@@ -82,6 +82,7 @@ Use the list below as a short reference and/or copy it and use as a checklist wh
 - [ ] Adding product variations from multiple product attributes should sync to Facebook.
 - [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
 - [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
+- [ ] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
 
 ### Product Set
 
@@ -378,6 +379,7 @@ You should see a message with a reference to Facebook Commerce Policies saying v
 - [ ] Adding product variations from multiple product attributes should sync to Facebook.
 - [ ] Managing stock for a variation and setting stock quantity to zero should remove the product from Facebook.
 - [ ] Managing stock for variable product at product level should remove the product and all its variations from Facebook.
+- [ ] Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
 
 ### Details
 
@@ -415,13 +417,41 @@ Update the product and watch out of stock variations removed from Facebook.
 
 #### Managing stock for variable product at product level should remove the product and all its variations from Facebook.
 
-Enable stock management at product level. And set Stock quantity to zero.
+Look at Facebook Product Sync box to see all the product synced.
+
+<img width="299" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/196137631-fcb91c8b-9b6c-4d30-9999-0845409ea010.png">
+
+Go to Facebook Commerce Manager Catalog Items to see all five product variations are synced.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/196137885-7b31765d-3d14-4396-8fe7-4c5653d2a964.png">
+
+Enable stock management at product level. And set Stock quantity to zero. Update the product.
 
 <img width="1232" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195833974-412f0fe9-0200-4a2c-a8f7-2712d5a08305.png">
 
-See the product removed from Facebook Catalog.
+See the product removed from Facebook Catalog. Facebook Product Sync box it empty.
 
-[[TODO: IMAGE HERE]]
+<img width="300" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/196138217-9e1a8e2d-6e1c-420c-b8ad-f06fd82e9b62.png">
+
+And Facebook Commerce Manager Catalog Items has no variable product present.
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/196138399-65688d81-1e92-4c4b-9c7a-2768e217a1ce.png">
+
+#### Managing stock for variable product at product level with a positive `Stock quantity` should add an out of stock product back into Facebook Catalog.
+
+Set a non zero Stock quantity for an Out of stock product which is not listed at Facebook Catalog.
+
+<img width="1238" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/196139822-0fdf0ff5-6e9e-41d7-b35f-876630638d27.png">
+
+Update the product and see Facebook Product Sync box with Facebook product IDs.
+
+<img width="305" alt="Edit_product_“New_variable_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/196140073-722450d3-49c7-440d-8bb9-00b74965d784.png">
+
+If the box is empty and has no variation ids, please, refresh the page since variation ids are obtained in some async way and may not be immediately present.
+
+Open Facebook Commerce Manager Catalog Items and see the product listed with all its variations which aren't individually excluded for Facebook sync or have out of stock individual settings. 
+
+<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/196140612-a1843bce-e4f0-4b6a-8f93-424c2fa31b29.png">
 
 ## Product Set
 
