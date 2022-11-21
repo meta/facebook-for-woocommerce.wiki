@@ -58,22 +58,30 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 
 ## Deploy
 
-### Cautions :warning:
+###
 
-Since the entry headings of *changelog.txt* are not in the usual WPORG format, using `woorelease` version ≤ **2.0.4** will cause [an issue when deploying to WPORG](https://github.com/woocommerce/facebook-for-woocommerce/issues/2087). The issue has been fixed in [woocommerce/woorelease#328](328-gh-woocommerce/woorelease), until it's released, please consider using woorelease `6a492b9abd379e8dc8f0e19807a39b4f6daa8720` or `develop` versions to avoid the issue. For example:
+<details>
+  <summary> :warning: <strong>Caution</strong> Woorelease version ≤ <strong>2.0.4</strong></summary>
+
+
+Since the entry headings of `changelog.txt` are not in the usual WPORG format, using `woorelease` version ≤ **2.0.4** will cause [an issue when deploying to WPORG](https://github.com/woocommerce/facebook-for-woocommerce/issues/2087). The issue has been fixed in [woocommerce/woorelease#328](328-gh-woocommerce/woorelease), until it's released, please consider using woorelease `6a492b9abd379e8dc8f0e19807a39b4f6daa8720` or `develop` versions to avoid the issue. For example:
 
 ```shell
 php woorelease.php release --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
 ```
 
-And about how to detect and fix this deployment issue after running `woorelease`, please refer to the [After deploy section](#after-deploy) for troubleshooting instructions.
+To detect and fix this deployment issue after running `woorelease`, please refer to the [After deploy section](#after-deploy) for troubleshooting instructions.
+
+</details>
+
+
 
 ---
 
-Deployment involves substituting the `simulate` command with the `release` command:
+Deployment involves substituting the `simulate` command with the `release` command (with or without `--update_changelog` as required):
 
 ```shell
-wr release --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
+wr release --product_version=X.X.X --update_changelog https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
 ```
 
 If you encounter an error with the SVN portion of the process, it's possible that you need to clear out the SVN cache:
