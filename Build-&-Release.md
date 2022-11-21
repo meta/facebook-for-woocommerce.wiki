@@ -21,7 +21,12 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 ## Preparing the release
 
 1. Create a `release/X.X.X` branch based off `develop`. Copy the URL for the branch from GitHub for use later (e.g. `https://github.com/woocommerce/facebook-for-woocommerce/tree/release/1.5.0`)
-2. Ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version (note the header formatting difference in `readme.txt`)
+
+2. Changelog - Note that there are two ways to prepare the required changelog entries, automatically (a.) and manually (b.). Method (a.) works well with the Facebook for WooCommerce repository.
+
+    a. Woorelease provides a `--generate_changelog` option that will automatically create the changelog entries in `readme.txt` and `changelog.txt`.
+
+    b. Alternatively, you can manually ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version (note the header formatting difference in `readme.txt`)
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
     * In the `changelog.txt` file the heading format is `2021-xx-xx - version X.X.X`should be left untouched, and will be automatically replaced during the release process.
     * Note that `2021-xx-xx` should be left with the `xx-xx` values unfilled, as they will be automatically replaced by Woorelease.
@@ -32,11 +37,22 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
        If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
        Copy the produced entries to the `changelog.txt` with the correct header.
 
-3. Using the URL from step 1, run 
-```
-wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
-```
-4. Confirm that there are no errors generated from the `simulate` command.
+3. Using the URL from step 1, to automatically generate the changelog entries, run
+    ```
+    wr simulate --product_version=X.X.X --generate_changelog https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
+    ```
+
+
+    Alternatively, if you have manually prepared the changelog entries, run
+
+
+    ```
+    wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
+    ```
+
+4. Confirm that there are no errors generated from the `simulate` command. 
+
+5. Review the generated `facebook-for-woocommerce.zip` package to confirm the release changes are included, the changelog entries look correct, and the version has been bumped where necessary.
 
 ## Deploy
 
