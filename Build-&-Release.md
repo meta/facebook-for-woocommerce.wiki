@@ -32,7 +32,10 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
        If you bump WP/WC tested versions, you can add  `--wp_tested=5.9 --wc_tested=6.0`. 
        Copy the produced entries to the `changelog.txt` with the correct header.
 
-3. Using the URL from step 1, run `wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X`
+3. Using the URL from step 1, run 
+```
+wr simulate --product_version=X.X.X https://github.com/woocommerce/facebook-for-woocommerce/tree/release/X.X.X
+```
 4. Confirm that there are no errors generated from the `simulate` command.
 
 ## Deploy
