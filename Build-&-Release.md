@@ -74,10 +74,6 @@ To detect and fix this deployment issue after running `woorelease`, please refer
 
 </details>
 
-
-
----
-
 Deployment involves substituting the `simulate` command with the `release` command (with or without `--update_changelog` as required):
 
 ```shell
