@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Ensure you have `svn` installed on your system by running `which svn`. For macOS, `svn` can be installed (if missing) using `brew install svn`.
-* Ensure you have [Woorelease](https://github.com/woocommerce/woorelease/blob/trunk/README.md)**>`2.3.0`** installed and configured.
+* Ensure you have [Woorelease](https://github.com/woocommerce/woorelease/blob/trunk/README.md) **> `2.3.0`** installed, along with its [prerequisites](https://github.com/woocommerce/woorelease/wiki/Prerequisites) and [setup](https://github.com/woocommerce/woorelease/wiki/Setup).
 
 In this guide, we will assume that the Woorelease script is aliased to `wr`.
 
