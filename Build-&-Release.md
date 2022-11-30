@@ -27,6 +27,7 @@ Also be aware that, in this guide, `X.X.X` is used as a placeholder but should b
 2. Changelog - Note that there are two ways to prepare the required changelog entries, automatically (a.) and manually (b.). Method (a.) works well with the Facebook for WooCommerce repository.
 
     a. Woorelease provides a `--generate_changelog` option that will automatically create the changelog entries in `readme.txt` and `changelog.txt`.
+    * If you want to exclude some changelog entries (e.g. "Fix - Reintegrate trunk to develop"), you can find the PRs and label them with `changelog: none`. Re-run the changelog generation, and you won't see the entries anymore.
 
     b. Alternatively, you can manually ensure the `readme.txt` and `changelog.txt` files have changelog entries for the changes included in the new version (note the header formatting difference in `readme.txt`)
     * In the `readme.txt` file the heading format is `= X.X.X - 2021-xx-xx =`
