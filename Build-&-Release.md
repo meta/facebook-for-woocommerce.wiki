@@ -102,8 +102,8 @@ wr wporg:release --product_version=X.X.X --release https://github.com/woocommerc
         1. Check the version by `Stable tag` in [https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk/readme.txt](https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk/readme.txt) to see if the new release is committed to `trunk`
         1. If the above version is the same as the one just released, then you can make up the missed version tag by `svn cp https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk https://plugins.svn.wordpress.org/facebook-for-woocommerce/tags/X.X.X -m "Tagging version X.X.X"`. Please note that the `X.X.X` is used as a placeholder but should be replaced with the *actual* release version (e.g., `1.5.0`).
         1. Wait for a while, and the zip file should be able to download from: [https://downloads.wordpress.org/plugin/facebook-for-woocommerce.x.x.x.zip](https://downloads.wordpress.org/plugin/facebook-for-woocommerce.x.x.x.zip)
-2. Create a PR to merge the release branch into `trunk`. Label the PR with `changelog: none` since they don't need to appear in future changelog generations.
-3. Create a PR to merge `trunk` into `develop`. This PR will have the additional merge commit. We do this to make sure that all the changes in the `trunk` are merged into `develop`. Label the PR with `changelog: none`.
+2. Create a PR to merge the release branch into `trunk`. Label the PR with `changelog: none` since they don't need to appear in future changelog generations. Merge the PR with a normal merge commit (i.e. do not use squash commit as it will cause issue in changelog generation in future release).
+3. Create a PR to merge `trunk` into `develop`. This PR will have the additional merge commit. We do this to make sure that all the changes in the `trunk` are merged into `develop`. Label the PR with `changelog: none`. Merge the PR with a normal merge commit.
 4. Close the release milestone.
 5. Publish any documentation updates relating to the release:
     * [User documentation](https://docs.woocommerce.com/document/facebook-for-woocommerce) 
