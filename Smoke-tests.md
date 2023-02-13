@@ -208,6 +208,8 @@ Create new product and fill the required fields.
 
 <img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195037386-4cd6bc16-899d-4250-a3f9-336720c7577a.png">
 
+❗ **Confirm** that the new product is set to `Sync and show in catalog` by default (see [#2473](https://github.com/woocommerce/facebook-for-woocommerce/pull/2473))
+
 Publish the product and see Facebook Product Sync box on the right has Facebook product ID.
 
 <img width="294" alt="Edit_product_“New_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195037619-029939e5-e83a-489e-bdb7-7926f588c5ae.png">
