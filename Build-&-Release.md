@@ -12,11 +12,11 @@ SVN requires the following to be present in the `~/.subversion/servers` file:
 wporgplugins = plugins.svn.wordpress.org
  
 [wporgplugins]
-username = automattic
+username = woocommerce
 store-passwords = no
 ```
 
-You will likely need to have the `automattic` WordPress.org password on hand for your first release. 
+You will likely need to have the `woocommerce` WordPress.org password on hand for your first release. 
 
 Also be aware that, in this guide, `X.X.X` is used as a placeholder but should be replaced with the _actual_ release version (e.g., `1.5.0`).
 
