@@ -20,8 +20,14 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 
 ### WooCommerce Activation Check
 
+#### Tests
+
 - [ ] Install and activate the plugin with WooCommerce de-activated.
 - [ ] Install and activate the plugin with WooCommerce activated.
+
+
+***
+
 
 ### Connect to Facebook Business Account
 
