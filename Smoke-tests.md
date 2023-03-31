@@ -1,4 +1,4 @@
-Use this guide to run smoke tests on the plugin. You can copy and paste this into a new GitHub issue for carrying out compatibility testing work. If there's a common use case or cause of errors that's not included, please add it!
+Use this guide to run smoke tests on the plugin. You can copy and paste this into a new GitHub issue for carrying out compatibility testing work. If there's a common use case or cause of errors that are not included, please add it!
 
 After each step during testing, be sure to check the debug logs as well as the browser console for errors, warnings or notices.
 
@@ -16,7 +16,12 @@ Note:
 
 # Tests list
 
-Use the list below as a short reference and/or copy it and use as a checklist when performing your tests.
+Use the list below as a short reference and/or copy it and use it as a checklist when performing your tests.
+
+### WooCommerce Activation Check
+
+- [ ] Install and activate the plugin with WooCommerce de-activated.
+- [ ] Install and activate the plugin with WooCommerce activated.
 
 ### Connect to Facebook Business Account
 
