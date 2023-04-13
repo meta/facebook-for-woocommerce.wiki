@@ -74,7 +74,7 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 - [ ] Facebook price will sync to Facebook Catalog and overwrite the regular price.
 - [ ] Zero stock quantity should remove a product from Facebook Catalog.
 - [ ] Positive stock quantity should put the product back to Facebook Catalog.
-- [ ] 'Do not sync' a product and confirm it is removed from Facebook Catalog.
+- [ ] 'Do not sync' a product and confirm it is removed from Facebook Catalog (after clicking the correct option on the popup).
 
 ### Simple Virtual Product
 
