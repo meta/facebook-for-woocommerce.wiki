@@ -102,8 +102,8 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 #### Prerequisites
 
 - [ ] A Category with products synced to Facebook.
-- [ ] A Category with produces not synced to Facebook.
-- [ ] A Category with produces either synced, partially synced or not synced to Facebook.
+- [ ] A Category with products not synced to Facebook.
+- [ ] A Category with products either synced, partially synced or not synced to Facebook.
 
 #### Tests
 
