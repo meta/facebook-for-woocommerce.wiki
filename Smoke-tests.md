@@ -66,6 +66,7 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 #### Prerequisites
 
 - [ ] A Simple Product synced to Facebook Catalog.
+- [ ] Go to WooCommerce > Settings > Products > Inventory, enable "Hide out of stock items from the catalog" and Save changes.
 
 #### Tests
 
