@@ -109,7 +109,7 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 
 - [ ] Facebook Set from a Category syncs to Facebook.
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
-- [ ] Facebook Set from a Category with no products synced to Facebook.
+- [ ] [FAILING] Facebook Set from a Category with no products synced to Facebook. (Known issue that no longer seems to appear)
 
 ### Messenger
 
@@ -497,7 +497,7 @@ Open Facebook Commerce Manager Catalog Items and see the product listed with all
 
 - [ ] Facebook Set from a Category syncs to Facebook.
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
-- [ ] Facebook Set from a Category with no products synced to Facebook.
+- [ ] Facebook Set from a Category with no products synced to Facebook. (Known issue that no longer seems to appear)
 
 ### Details
 
@@ -633,6 +633,8 @@ Update the product, run `wc_facebook_regenerate_feed ` action and check the feed
 ## Known Issues 
 
 ### Facebook Set from a Category with no products synced to Facebook syncs products to Facebook.
+
+This known issue appears to no longer occur - 19 July 2023 (@krutidugade)
 
 Having a Category with no products synced.
 
