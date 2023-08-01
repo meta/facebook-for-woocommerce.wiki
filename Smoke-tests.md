@@ -329,6 +329,10 @@ See the product missing from Facebook Catalog.
 
 <img width="1728" alt="Facebook" src="https://user-images.githubusercontent.com/9010963/194553963-0a8a1966-28a3-4c98-9962-0e7e86d31975.png">
 
+**NOTE** As of 1 August 2023, products appear to simple be listed as Out Of Stock / Sold:
+<img width="492" alt="image" src="https://github.com/woocommerce/facebook-for-woocommerce/assets/228780/3985f169-f8a9-4686-8fbd-71b5210ce923">
+
+
 And Facebook product Sync box change from 
 
 <img width="294" alt="Edit_product_“Default_placeholder_product”_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/194554582-3279056f-93a2-43b2-91c5-4af283c57ad0.png">
