@@ -433,7 +433,7 @@ Enable `Manage stock?` at one of the product variations and set `Stock quantity`
 
 Update the product and watch out of stock variations removed from Facebook.
 
-[[TODO: IMAGE HERE]]
+<img width="251" alt="image" src="https://github.com/woocommerce/facebook-for-woocommerce/assets/228780/63cf1da4-5ec8-4b45-943c-97cdbb9a4968">
 
 #### Managing stock for a variation and setting stock quantity to a positive non-zero value should add the product variation to Facebook Catalog Items.
 
