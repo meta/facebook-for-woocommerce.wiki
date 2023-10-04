@@ -10,15 +10,15 @@ Note:
 
 2. It seems like the plugin does not work very well with "External/Affiliate product", so when you are doing the following testing, the product and category mentioned below should not be related to "External/Affiliate product" (the product does not have a "Facebook" tab in the Edit Product > Product data section); "Simple product" or "Variable product" would work fine.
 
-- [ ] Activate/deactivate the plugin.
-- [ ] Connect to a Facebook business account.
-- [ ] Enable "Log plugin events for debugging" after connecting an account.
-
 # Tests list
 
 Use the list below as a short reference and/or copy it and use it as a checklist when performing your tests.
 
 ### WooCommerce Activation Check
+
+- [ ] Activate/deactivate the plugin.
+- [ ] Connect to a Facebook business account.
+- [ ] Enable "Log plugin events for debugging" after connecting an account.
 
 #### Tests
 
@@ -220,7 +220,7 @@ Create new product and fill the required fields.
 
 <img width="1728" alt="Add_new_product_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195037386-4cd6bc16-899d-4250-a3f9-336720c7577a.png">
 
-❗ **Confirm** that the new product is set to `Sync and show in catalog` by default (see [#2473](https://github.com/woocommerce/facebook-for-woocommerce/pull/2473))
+❗ **Confirm** that the new product is set to `Sync and show in catalog` by default (see https://github.com/woocommerce/facebook-for-woocommerce/pull/2473)
 
 Publish the product and see Facebook Product Sync box on the right has Facebook product ID.
 
