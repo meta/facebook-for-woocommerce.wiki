@@ -109,7 +109,7 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 
 - [ ] Facebook Set from a Category syncs to Facebook.
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
-- [ ] [FAILING] Facebook Set from a Category with no products synced to Facebook. (Known issue that no longer seems to appear)
+- [ ] Facebook Set from a Category with no products does not sync to Facebook.
 
 ### Messenger
 
@@ -501,7 +501,7 @@ Open Facebook Commerce Manager Catalog Items and see the product listed with all
 
 - [ ] Facebook Set from a Category syncs to Facebook.
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
-- [ ] Facebook Set from a Category with no products synced to Facebook. (Known issue that no longer seems to appear)
+- [ ] Facebook Set from a Category with no products does not sync to Facebook.
 
 ### Details
 
@@ -636,9 +636,7 @@ Update the product, run `wc_facebook_regenerate_feed ` action and check the feed
 
 ## Known Issues 
 
-### Facebook Set from a Category with no products synced to Facebook syncs products to Facebook.
-
-This known issue appears to no longer occur - 19 July 2023 (@krutidugade)
+### Facebook Set from a Category with no products synced to Facebook dose not sync products to Facebook.
 
 Having a Category with no products synced.
 
@@ -647,7 +645,3 @@ Having a Category with no products synced.
 You should see an alert message.
 
 <img width="448" alt="wordpress-facebook_ddev_site_says" src="https://user-images.githubusercontent.com/9010963/195008632-983a4c44-40b3-43d5-8d62-ebf6c89fa23d.png">
-
-But Facebook Product Set created and products synced to Facebook.
-
-<img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195009600-41f0525e-33d2-4155-afc6-67c31f8e44df.png">
