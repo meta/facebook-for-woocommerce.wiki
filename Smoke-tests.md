@@ -111,13 +111,6 @@ Use the list below as a short reference and/or copy it and use it as a checklist
 - [ ] Facebook Set from excluded Category does not sync to Facebook.
 - [ ] Facebook Set from a Category with no products does not sync to Facebook.
 
-### Messenger
-
-#### Tests
-
-- [ ] Enable Messenger and confirm the chat widget loads.
-- [ ] Disable Messenger and confirm no chat widget present.
-
 ### Product Feed
 
 #### Prerequisites
@@ -546,43 +539,6 @@ And the Set created.
 Make sure Facebook Commerce Manager does not have the set synced to Facebook.
 
 <img width="1728" alt="WooCommerce_Account" src="https://user-images.githubusercontent.com/9010963/195007034-766dcaa3-359a-4c51-b3e9-d7d30dd91fa5.png">
-
-## Messenger
-
-### Test
-
-- [ ] Enable Messenger and confirm the chat widget loads.
-- [ ] Disable Messenger and confirm no chat widget present.
-
-### Details
-
-#### Enable Messenger and confirm the chat widget loads.
-
-Check the box and Save changes.
-
-<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195013218-a42b76e4-ea2e-4ae3-8910-106c173e4140.png">
-
-Successfully enabled Messenger will show some details on a page.
-
-<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195014284-6900f673-8c2d-48c8-b510-ece7b484f87b.png">
-
-Open public store and check Messenger widget loads (bottom right).
-
-<img width="1728" alt="Products_–_WordPress-Facebook" src="https://user-images.githubusercontent.com/9010963/195014641-72a594e8-4590-4702-a5c0-8ab33a64d3de.png">
-
-#### Disable Messenger and confirm no chat widget present.
-
-Uncheck the box and hit Save changes.
-
-<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195015337-b9d1bfa5-25f3-40a7-9464-c66fcbefaf76.png">
-
-You will see a page with settings saved and no Messenger details present on it.
-
-<img width="1728" alt="Facebook_for_WooCommerce_‹_WordPress-Facebook_—_WordPress" src="https://user-images.githubusercontent.com/9010963/195015538-4c872042-131a-41d9-865b-70c084e3714e.png">
-
-Confirm public store pages do not have Messenger widget (bottom right).
-
-<img width="1728" alt="Products_–_WordPress-Facebook" src="https://user-images.githubusercontent.com/9010963/195015686-bb3f9e04-a1e9-4049-beb2-bf5183ce7ec3.png">
 
 ## Product Feed
 
